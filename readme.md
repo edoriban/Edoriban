@@ -12,11 +12,12 @@ To see my profile in detail, I recommend to look at my LinkedIn profile.
 ## Skills
 
 **Languages**
-
+![Rust](https://img.shields.io/badge/Rust-000000?flat&logo=rust&logoColor=white)&nbsp;
 ![Python](https://img.shields.io/badge/Python-3776AB?flat&logo=python&logoColor=white)&nbsp;
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?flat&logo=typescript&logoColor=white)&nbsp;
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?flat&logo=javascript&logoColor=black)&nbsp;
-![Rust](https://img.shields.io/badge/Rust-000000?flat&logo=rust&logoColor=white)&nbsp;
+![C#](https://img.shields.io/badge/C%23-239120?flat&logo=csharp&logoColor=white)&nbsp;
+![SQL](https://img.shields.io/badge/SQL-4479A1?flat&logo=postgresql&logoColor=white)&nbsp;
 
 **AI & Computer Vision**
 
@@ -30,9 +31,9 @@ To see my profile in detail, I recommend to look at my LinkedIn profile.
 
 ![React](https://img.shields.io/badge/React-20232A?flat&logo=react&logoColor=61DAFB)&nbsp;
 ![Next](https://img.shields.io/badge/Next-000000?flat&logo=nextdotjs&logoColor=FFFFFF)&nbsp;
+![Leptos](https://img.shields.io/badge/Leptos-EF3939?flat&logo=rust&logoColor=white)&nbsp;
 ![Astro](https://img.shields.io/badge/Astro-BC52EE?flat&logo=astro&logoColor=white)&nbsp;
 ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?flat&logo=tailwindcss&logoColor=white)&nbsp;
-![Vite](https://img.shields.io/badge/Vite-3254CC?flat&logo=vite&logoColor=white)&nbsp;
 ![Tauri](https://img.shields.io/badge/Tauri-24C8D8?flat&logo=tauri&logoColor=white)&nbsp;
 ![React Native](https://img.shields.io/badge/React_Native-20232A?flat&logo=react&logoColor=61DAFB)&nbsp;
 
@@ -41,9 +42,10 @@ To see my profile in detail, I recommend to look at my LinkedIn profile.
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?flat&logo=fastapi&logoColor=white)&nbsp;
 ![Nodejs](https://img.shields.io/badge/Node.js-43853D?flat&logo=nodedotjs&logoColor=white)&nbsp;
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?flat&logo=postgresql&logoColor=white)&nbsp;
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?flat&logo=microsoftsqlserver&logoColor=white)&nbsp;
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?flat&logo=mongodb&logoColor=white)&nbsp;
 ![Redis](https://img.shields.io/badge/Redis-DC382D?flat&logo=redis&logoColor=white)&nbsp;
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?flat&logo=prisma&logoColor=white)&nbsp;
-![Drizzle](https://img.shields.io/badge/Drizzle-C5F74F?flat&logo=drizzle&logoColor=black)&nbsp;
 
 **Industrial**
 
@@ -55,7 +57,7 @@ To see my profile in detail, I recommend to look at my LinkedIn profile.
 ![Docker](https://img.shields.io/badge/Docker-2496ED?flat&logo=docker&logoColor=white)&nbsp;
 ![Nginx](https://img.shields.io/badge/Nginx-009639?flat&logo=nginx&logoColor=white)&nbsp;
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?flat&logo=grafana&logoColor=white)&nbsp;
-![Git](https://img.shields.io/badge/Git-F05032?flat&logo=git&logoColor=white)&nbsp;
+![Linux](https://img.shields.io/badge/Linux-FCC624?flat&logo=linux&logoColor=black)&nbsp;
 ![GitHub](https://img.shields.io/badge/GitHub-181717?flat&logo=github&logoColor=white)&nbsp;
 
 
